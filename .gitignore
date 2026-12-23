@@ -1,0 +1,18 @@
+# Raw and exported data
+*.csv
+*.xlsx
+*.zip
+data/
+
+# Credentials
+.env
+*.pgpass
+*.pem
+*.key
+
+# Temporary and OS files
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
