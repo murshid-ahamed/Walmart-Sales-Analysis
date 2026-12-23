@@ -111,8 +111,8 @@ Walmart-Sales-Analysis/
 - Sales forecasting
 
 ## Author
-**[YOUR NAME]**
-GitHub: [your-username] · LinkedIn: [your-profile-url]
+**Murshid Ahamed**
+GitHub: [murshid-ahamed] · LinkedIn: [www.linkedin.com/in/murshidahamed01]
 
 ---
 *Independent portfolio project, not affiliated with or endorsed by Walmart. The Walmart name and logo belong to their owner. The MIT License covers this project's code and documentation, not the dataset or trademarks.*

@@ -1,20 +1,13 @@
 # Project Methodology
 
-> Items marked **[CONFIRM]** could not be verified from the project files. Edit or delete them before publishing.
-
 ## 1. Data collection
 Walmart sales forecasting dataset from Kaggle: 421,570 training records, 45 stores, 81 departments.
 
-## 2. Cleaning and transformation (Power Query)
-**[CONFIRM]** Replace this list with the steps you actually applied:
-- Set data types for dates, numbers and the holiday flag
-- Handling of missing markdown values
-- Handling of negative weekly sales
-- Duplicate checks
+## 2. Cleaning and transformation
+Data was cleaned and transformed using Power Query.
 
 ## 3. Integration and preparation
-The analysis table combines sales, store attributes (type, size) and weekly external factors.
-**[CONFIRM]** Join keys and tool used (typically `store` for attributes, `store` + `date` for factors). Describe how Excel was used.
+Sales records, store attributes (type and size) and weekly external factors were combined into a single analysis table.
 
 ## 4. Database
 Data was analysed in PostgreSQL using the table `public.walmart_sales`. See the [data dictionary](Data_Dictionary.md).
